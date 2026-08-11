@@ -1,6 +1,5 @@
 
-
-crewai
+crewai[google-genai]
 crewai-tools>=0.1.0
 tavily-python>=0.3.0
 streamlit>=1.32.0
