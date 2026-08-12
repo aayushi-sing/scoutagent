@@ -133,7 +133,7 @@ This isn't a wrapper around a single prompt — it's an exercise in the parts of
 | Layer | Choice | Why |
 |---|---|---|
 | Orchestration | [CrewAI](https://www.crewai.com/) 1.15.9 | Sequential multi-agent process with explicit task/context wiring |
-| LLM | OpenRouter (`inclusionai/ling-3.0-flash:free`) | Free-tier model; provider is swappable in one file |
+| LLM | Google Gemini (`gemini/gemini-3.1-flash-lite`) | Free-tier model; provider is swappable in one file |
 | Web search / tool use | [Tavily](https://tavily.com/) API | Live, structured web search as a CrewAI tool |
 | Interface | [Streamlit](https://streamlit.io/) | Fast iteration on a research-tool UI |
 | Persistence | SQLite (run history) + local JSON (agent memory) | Simple, inspectable, zero external dependencies |
